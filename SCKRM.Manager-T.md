@@ -7,6 +7,7 @@
 [제네릭](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - T : [MonoBehaviour](https://docs.unity3d.com/kr/2021.3/ScriptReference/MonoBehaviour.html)
 
 ## 설명
+싱글톤을 자동화하기 위해 존재합니다
 
 ## 변수 (프로퍼티)
 없음
