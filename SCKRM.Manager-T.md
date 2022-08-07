@@ -7,8 +7,6 @@
 [제네릭](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - T : [MonoBehaviour](https://docs.unity3d.com/kr/2021.3/ScriptReference/MonoBehaviour.html)
 
 ## 설명
-특정한 날을 기념하기 위한 클래스 입니다 (예: 쿠루미쨩 생일)  
-기념일이 되면 SC KRM이 시작될 때 알림을 표시합니다
 
 ## 변수 (프로퍼티)
 없음
