@@ -14,20 +14,10 @@
 없음
 
 ## [정적](https://docs.microsoft.com/ko-kr/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members) 변수 (프로퍼티)
-### instance (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [T](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics)  
-
-### 설명
-싱글톤의 인스턴스입니다
+없음
 
 ## 메소드
 없음
 
 ## [정적](https://docs.microsoft.com/ko-kr/dotnet/csharp/programming-guide/classes-and-structs/static-classes-and-static-class-members) 메소드
-### SingletonCheck([T](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) [manager](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names)) (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [bool](https://docs.microsoft.com/ko-kr/dotnet/api/system.boolean?view=netframework-4.8)  
-
-### 설명
-싱글톤을 초기화합니다  
+없음
