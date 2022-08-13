@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [PropertyAttribute](https://docs.unity3d.com/ScriptReference/PropertyAttribute.html)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 ### order (상속)  
@@ -15,6 +16,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 ### 설명
+없음
 
 
 ### TypeId (상속)  
@@ -23,6 +25,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
+없음
 
 ## 필드
 ### label  
@@ -30,6 +33,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 ## 메소드
 ### Equals (상속)  

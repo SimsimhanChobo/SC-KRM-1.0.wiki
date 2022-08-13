@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Enum](https://docs.microsoft.com/ko-kr/dotnet/api/System.Enum?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  
@@ -16,6 +17,7 @@
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### Down  
@@ -23,6 +25,7 @@
 타입 - [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)  
 
 ### 설명
+없음
 
 
 ### Alway  
@@ -30,6 +33,7 @@
 타입 - [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)  
 
 ### 설명
+없음
 
 
 ### Up  
@@ -37,6 +41,7 @@
 타입 - [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)  
 
 ### 설명
+없음
 
 ## 메소드
 ### GetValue (상속)  

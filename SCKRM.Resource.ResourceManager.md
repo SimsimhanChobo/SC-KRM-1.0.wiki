@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 ### nameSpaces  
@@ -14,6 +15,7 @@
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### textureExtension  
@@ -22,6 +24,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### textExtension  
@@ -30,6 +33,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### audioExtension  
@@ -38,6 +42,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### videoExtension  
@@ -46,6 +51,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### isInitialLoadPackTexturesEnd  
@@ -55,6 +61,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### isInitialLoadSpriteEnd  
@@ -64,6 +71,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### isInitialLoadAudioEnd  
@@ -73,6 +81,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### isAudioReset  
@@ -82,6 +91,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### isInitialLoadLanguageEnd  
@@ -91,6 +101,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 
 ### isResourceRefesh  
@@ -100,6 +111,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
+없음
 
 ## 필드
 ### defaultNameSpace  
@@ -107,6 +119,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### assetsPath  
@@ -114,6 +127,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### texturePath  
@@ -121,6 +135,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### soundPath  
@@ -128,6 +143,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### nbsPath  
@@ -135,6 +151,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### languagePath  
@@ -142,6 +159,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### settingsPath  
@@ -149,6 +167,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### resourceRefreshAsyncTask  
@@ -156,6 +175,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
 
 ### 설명
+없음
 
 
 ### resourceRefreshDetailedAsyncTask  
@@ -163,6 +183,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
 
 ### 설명
+없음
 
 ## 메소드
 ### ResourceRefresh  

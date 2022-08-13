@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  

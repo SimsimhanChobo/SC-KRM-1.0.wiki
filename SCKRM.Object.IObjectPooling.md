@@ -5,6 +5,7 @@
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IObjectPooling](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Object.IObjectPooling)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 ### objectKey  
@@ -14,6 +15,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
 ### 설명
+없음
 
 
 ### isActived  
@@ -23,6 +25,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
 ### 설명
+없음
 
 
 ### refreshableObjects  
@@ -31,6 +34,7 @@ set 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/langua
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
 ### 설명
+없음
 
 ## 필드
 없음  

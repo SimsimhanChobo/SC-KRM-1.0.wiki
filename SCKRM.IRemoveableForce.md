@@ -5,6 +5,7 @@
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IRemoveableForce](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.IRemoveableForce)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  

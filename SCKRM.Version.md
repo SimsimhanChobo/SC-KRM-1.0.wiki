@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ValueType](https://docs.microsoft.com/ko-kr/dotnet/api/System.ValueType?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  
@@ -16,6 +17,7 @@
 타입 - [UInt64](https://docs.microsoft.com/ko-kr/dotnet/api/System.UInt64?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### minor  
@@ -23,6 +25,7 @@
 타입 - [UInt64](https://docs.microsoft.com/ko-kr/dotnet/api/System.UInt64?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### patch  
@@ -30,6 +33,7 @@
 타입 - [UInt64](https://docs.microsoft.com/ko-kr/dotnet/api/System.UInt64?view=netframework-4.8)  
 
 ### 설명
+없음
 
 ## 메소드
 ### Equals (상속)  

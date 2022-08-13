@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  
@@ -16,6 +17,7 @@
 타입 - [FilterMode](https://docs.unity3d.com/ScriptReference/FilterMode.html)  
 
 ### 설명
+없음
 
 
 ### mipmapUse  
@@ -23,6 +25,7 @@
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### compressionType  
@@ -30,6 +33,7 @@
 타입 - [CompressionType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.CompressionType)  
 
 ### 설명
+없음
 
 ## 메소드
 ### Equals (상속)  

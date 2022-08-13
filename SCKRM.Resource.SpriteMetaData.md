@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  
@@ -16,6 +17,7 @@
 타입 - [JRect](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JRect)  
 
 ### 설명
+없음
 
 
 ### pivot  
@@ -23,6 +25,7 @@
 타입 - [JVector2](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JVector2)  
 
 ### 설명
+없음
 
 
 ### pixelsPerUnit  
@@ -30,6 +33,7 @@
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### border  
@@ -37,6 +41,7 @@
 타입 - [JVector4](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JVector4)  
 
 ### 설명
+없음
 
 ## 메소드
 ### RectMinMax  

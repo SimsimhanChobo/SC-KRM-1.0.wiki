@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ValueType](https://docs.microsoft.com/ko-kr/dotnet/api/System.ValueType?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  
@@ -16,6 +17,7 @@
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### path  
@@ -23,6 +25,7 @@
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### nameSpace  
@@ -30,6 +33,7 @@
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 ### 설명
+없음
 
 ## 메소드
 ### ToString (상속)  

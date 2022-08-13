@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [SaveLoadAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.SaveLoad.SaveLoadAttribute)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 ### TypeId (상속)  
@@ -14,6 +15,7 @@
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
+없음
 
 ## 필드
 없음  

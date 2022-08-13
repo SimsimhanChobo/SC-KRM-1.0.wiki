@@ -6,6 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Enum](https://docs.microsoft.com/ko-kr/dotnet/api/System.Enum?view=netframework-4.8)  
 
 ## 설명
+없음
 
 ## 프로퍼티
 없음  
@@ -16,6 +17,7 @@
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### AccountPictures  
@@ -23,6 +25,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### AdminTools  
@@ -30,6 +33,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### AppDataDesktop  
@@ -37,6 +41,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### AppDataDocuments  
@@ -44,6 +49,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### AppDataFavorites  
@@ -51,6 +57,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### AppDataProgramData  
@@ -58,6 +65,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ApplicationShortcuts  
@@ -65,6 +73,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CameraRoll  
@@ -72,6 +81,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CDBurning  
@@ -79,6 +89,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CommonAdminTools  
@@ -86,6 +97,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CommonOemLinks  
@@ -93,6 +105,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CommonPrograms  
@@ -100,6 +113,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CommonStartMenu  
@@ -107,6 +121,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CommonStartup  
@@ -114,6 +129,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### CommonTemplates  
@@ -121,6 +137,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Contacts  
@@ -128,6 +145,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Cookies  
@@ -135,6 +153,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Desktop  
@@ -142,6 +161,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### DeviceMetadataStore  
@@ -149,6 +169,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Documents  
@@ -156,6 +177,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### DocumentsLibrary  
@@ -163,6 +185,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### DocumentsLocalized  
@@ -170,6 +193,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Downloads  
@@ -177,6 +201,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### DownloadsLocalized  
@@ -184,6 +209,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Favorites  
@@ -191,6 +217,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Fonts  
@@ -198,6 +225,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### GameTasks  
@@ -205,6 +233,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### History  
@@ -212,6 +241,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ImplicitAppShortcuts  
@@ -219,6 +249,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### InternetCache  
@@ -226,6 +257,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Libraries  
@@ -233,6 +265,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Links  
@@ -240,6 +273,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### LocalAppData  
@@ -247,6 +281,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### LocalAppDataLow  
@@ -254,6 +289,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### LocalizedResourcesDir  
@@ -261,6 +297,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Music  
@@ -268,6 +305,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### MusicLibrary  
@@ -275,6 +313,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### MusicLocalized  
@@ -282,6 +321,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### NetHood  
@@ -289,6 +329,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Objects3D  
@@ -296,6 +337,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### OriginalImages  
@@ -303,6 +345,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PhotoAlbums  
@@ -310,6 +353,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PicturesLibrary  
@@ -317,6 +361,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Pictures  
@@ -324,6 +369,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PicturesLocalized  
@@ -331,6 +377,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Playlists  
@@ -338,6 +385,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PrintHood  
@@ -345,6 +393,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Profile  
@@ -352,6 +401,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramData  
@@ -359,6 +409,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramFiles  
@@ -366,6 +417,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramFilesX64  
@@ -373,6 +425,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramFilesX86  
@@ -380,6 +433,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramFilesCommon  
@@ -387,6 +441,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramFilesCommonX64  
@@ -394,6 +449,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ProgramFilesCommonX86  
@@ -401,6 +457,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Programs  
@@ -408,6 +465,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Public  
@@ -415,6 +473,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicDesktop  
@@ -422,6 +481,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicDocuments  
@@ -429,6 +489,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicDownloads  
@@ -436,6 +497,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicGameTasks  
@@ -443,6 +505,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicLibraries  
@@ -450,6 +513,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicMusic  
@@ -457,6 +521,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicPictures  
@@ -464,6 +529,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicRingtones  
@@ -471,6 +537,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicUserTiles  
@@ -478,6 +545,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### PublicVideos  
@@ -485,6 +553,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### QuickLaunch  
@@ -492,6 +561,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Recent  
@@ -499,6 +569,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### RecordedTVLibrary  
@@ -506,6 +577,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### ResourceDir  
@@ -513,6 +585,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Ringtones  
@@ -520,6 +593,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### RoamingAppData  
@@ -527,6 +601,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### RoamedTileImages  
@@ -534,6 +609,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### RoamingTiles  
@@ -541,6 +617,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SampleMusic  
@@ -548,6 +625,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SamplePictures  
@@ -555,6 +633,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SamplePlaylists  
@@ -562,6 +641,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SampleVideos  
@@ -569,6 +649,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SavedGames  
@@ -576,6 +657,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SavedSearches  
@@ -583,6 +665,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Screenshots  
@@ -590,6 +673,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SearchHistory  
@@ -597,6 +681,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SearchTemplates  
@@ -604,6 +689,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SendTo  
@@ -611,6 +697,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SidebarDefaultParts  
@@ -618,6 +705,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SidebarParts  
@@ -625,6 +713,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SkyDrive  
@@ -632,6 +721,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SkyDriveCameraRoll  
@@ -639,6 +729,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SkyDriveDocuments  
@@ -646,6 +737,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SkyDrivePictures  
@@ -653,6 +745,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### StartMenu  
@@ -660,6 +753,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Startup  
@@ -667,6 +761,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### System  
@@ -674,6 +769,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### SystemX86  
@@ -681,6 +777,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Templates  
@@ -688,6 +785,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### UserPinned  
@@ -695,6 +793,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### UserProfiles  
@@ -702,6 +801,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### UserProgramFiles  
@@ -709,6 +809,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### UserProgramFilesCommon  
@@ -716,6 +817,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Videos  
@@ -723,6 +825,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### VideosLibrary  
@@ -730,6 +833,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### VideosLocalized  
@@ -737,6 +841,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 
 ### Windows  
@@ -744,6 +849,7 @@
 타입 - [KnownFolderType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.KnownFolder.KnownFolderType)  
 
 ### 설명
+없음
 
 ## 메소드
 ### GetValue (상속)  
