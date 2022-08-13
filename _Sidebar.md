@@ -4,6 +4,8 @@
   * [AnniversaryManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AnniversaryManager)
   * [SetNameAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.SetNameAttribute)
   * [NotNullAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NotNullAttribute)
+  * [WikiIgnoreAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.WikiIgnoreAttribute)
+  * [WikiDescriptionAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.WikiDescriptionAttribute)
   * [FileDialogIcon](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialogIcon)
   * [InfiniteLoopDetector](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.InfiniteLoopDetector)
   * [InitialLoadManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.InitialLoadManager)
@@ -208,7 +210,6 @@
     * [JColor](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JColor)
     * [JColor32](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JColor32)
   * Input
-    * [DefaultInput](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.DefaultInput)
     * [InputManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputManager)
     * [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)
     * UI
@@ -238,9 +239,6 @@
     * [DebugManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.DebugUI.DebugManager)
     * [DebugText](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.DebugUI.DebugText)
     * [PerformanceGraph](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.DebugUI.PerformanceGraph)
-  * CustomProperty
-    * [SetNameAttributeDrawer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.CustomProperty.SetNameAttributeDrawer)
-    * [NotNullAttributeDrawer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.CustomProperty.NotNullAttributeDrawer)
   * Cursor
     * [CursorManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Cursor.CursorManager)
   * Compress

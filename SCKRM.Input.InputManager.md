@@ -80,7 +80,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 ### 설명
-픽셀 좌표의 현재 마우스 위치
+픽셀 좌표의 현재 마우스 위치  
 The current mouse position in pixel coordinates
 
 
@@ -104,7 +104,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-사용자가 키 KeyCode 열거형 매개변수로 식별되는 키를 누르고 있는 동안 true를 반환합니다
+사용자가 키 KeyCode 열거형 매개변수로 식별되는 키를 누르고 있는 동안 true를 반환합니다  
 Returns true while the user holds down the key identified by the key KeyCode enum parameter
 
 
@@ -113,7 +113,7 @@ Returns true while the user holds down the key identified by the key KeyCode enu
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-사용자가 딕셔너리로 식별된 키를 누르고 있는 동안 true를 반환합니다.
+사용자가 딕셔너리로 식별된 키를 누르고 있는 동안 true를 반환합니다.  
 Returns true while the user is holding down the key identified by the dictionary.
 
 
@@ -122,7 +122,7 @@ Returns true while the user is holding down the key identified by the dictionary
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-사용자가 딕셔너리로 식별된 키를 누르고 있는 동안 true를 반환합니다.
+사용자가 딕셔너리로 식별된 키를 누르고 있는 동안 true를 반환합니다.  
 Returns true while the user is holding down the key identified by the dictionary.
 
 
@@ -131,7 +131,7 @@ Returns true while the user is holding down the key identified by the dictionary
 반환 타입 - [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)  
 
 ### 설명
-현재 마우스 델타
+현재 마우스 델타  
 The current mouse delta
 
 
@@ -140,7 +140,7 @@ The current mouse delta
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-주어진 마우스 버튼을 누르고 있는지 여부를 반환합니다
+주어진 마우스 버튼을 누르고 있는지 여부를 반환합니다  
 Returns whether the given mouse button is held down
 
 
@@ -149,7 +149,7 @@ Returns whether the given mouse button is held down
 반환 타입 - [Vector2](https://docs.unity3d.com/ScriptReference/Vector2.html)  
 
 ### 설명
-현재 마우스 스크롤 델타
+현재 마우스 스크롤 델타  
 The current mouse delta
 
 
@@ -158,7 +158,7 @@ The current mouse delta
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-사용자가 키나 마우스 버튼을 누르는 첫 번째 프레임에 true를 반환합니다
+사용자가 키나 마우스 버튼을 누르는 첫 번째 프레임에 true를 반환합니다  
 Returns true the first frame the user hits any key or mouse button
 
 
@@ -167,7 +167,7 @@ Returns true the first frame the user hits any key or mouse button
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-현재 누르고 있는 키나 마우스 버튼이 있습니까?
+현재 누르고 있는 키나 마우스 버튼이 있습니까?  
 Is any key or mouse button currently held down?
 
 
@@ -176,7 +176,7 @@ Is any key or mouse button currently held down?
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-인풋 락을 체크합니다 무시할 인풋 락을 제외한 락중에 하나라도 락이 걸려있다면 true를 반환합니다
+인풋 락을 체크합니다 무시할 인풋 락을 제외한 락중에 하나라도 락이 걸려있다면 true를 반환합니다  
 Checks input locks. Returns true if any of the locks except the input lock to ignore are locked.
 
 

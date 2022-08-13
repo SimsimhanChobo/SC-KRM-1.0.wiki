@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명
-no scene
+no scene  
 씬이 없습니다
 
 ## 프로퍼티

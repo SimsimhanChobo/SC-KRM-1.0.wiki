@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명
-It is not possible to use {method} functions when not in play mode.
+It is not possible to use {method} functions when not in play mode.  
 플레이 모드가 아닐때 이 함수를 사용하는건 불가능합니다
 
 ## 프로퍼티

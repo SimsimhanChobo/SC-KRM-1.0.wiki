@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명
-Search function cannot be used outside of play mode
+Search function cannot be used outside of play mode  
 플레이 모드가 아니면 Search 함수를 사용할 수 없습니다
 
 ## 프로퍼티

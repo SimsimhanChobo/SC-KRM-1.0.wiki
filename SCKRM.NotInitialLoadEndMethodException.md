@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명
-Initial loading was not finished, but I tried to use a function that needs loading
+Initial loading was not finished, but I tried to use a function that needs loading  
 초기 로딩이 안끝났는데 로딩이 필요한 함수를 사용하려 했습니다
 
 ## 프로퍼티

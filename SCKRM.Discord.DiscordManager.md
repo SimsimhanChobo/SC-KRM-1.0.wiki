@@ -176,6 +176,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
-디스코드 API를 정상적으로 불러왔는지 체크하고,
+디스코드 API를 정상적으로 불러왔는지 체크하고,  
 실패하면 심각한 오류가 발생할 수 있으니, 프로그램을 종료합니다
 

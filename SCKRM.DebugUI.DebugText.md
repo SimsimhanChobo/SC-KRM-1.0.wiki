@@ -91,13 +91,13 @@ F3 디버그 모드의 오른쪽 텍스트가 새로고침될때 호출되는 �
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
-라벨을 만듭니다
-
-예시 코드:
-```C#
-LabelValue("Delta Time", Kernel.deltaTime, fastString);
-//결과: Delta Time - 0.016666666
-```
+라벨을 만듭니다  
+  
+예시 코드:  
+```C#  
+LabelValue("Delta Time", Kernel.deltaTime, fastString);  
+//결과: Delta Time - 0.016666666  
+```  
 
 
 

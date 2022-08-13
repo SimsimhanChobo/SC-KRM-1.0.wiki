@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명
-No object in resource folder
+No object in resource folder  
 리소스 폴더에 오브젝트가 없습니다
 
 ## 프로퍼티

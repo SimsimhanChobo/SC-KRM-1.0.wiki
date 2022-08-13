@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명
-Failed to execute function because script does not exist
+Failed to execute function because script does not exist  
 스크립트가 없어서 함수를 실행하지 못했습니다
 
 ## 프로퍼티
