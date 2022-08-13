@@ -5,7 +5,7 @@
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IObjectPooling](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Object.IObjectPooling)  
 
 ## 설명
-없음
+오브젝트 풀링 인터페이스
 
 ## 프로퍼티
 ### objectKey  
@@ -39,12 +39,16 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ## 필드
 없음  
 
+## 이벤트
+없음  
+
 ## 메소드
 ### OnCreate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### OnCreateDefault  
@@ -52,6 +56,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+오브젝트를 생성할때의 기본 스크립트
 
 
 ### RemoveDefault  
@@ -59,10 +64,5 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
 ### 설명
+오브젝트를 삭제할때의 기본 스크립트
 
-
-### RemoveDefault  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
-
-### 설명

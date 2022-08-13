@@ -6,12 +6,15 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
-없음
+Easing Function 관련 메소드가 들어있는 클래스 입니다
 
 ## 프로퍼티
 없음  
 
 ## 필드
+없음  
+
+## 이벤트
 없음  
 
 ## 메소드
@@ -20,6 +23,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### Spring  
@@ -27,6 +31,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInQuad  
@@ -34,6 +39,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutQuad  
@@ -41,6 +47,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutQuad  
@@ -48,6 +55,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInCubic  
@@ -55,6 +63,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutCubic  
@@ -62,6 +71,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutCubic  
@@ -69,6 +79,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInQuart  
@@ -76,6 +87,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutQuart  
@@ -83,6 +95,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutQuart  
@@ -90,6 +103,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInQuint  
@@ -97,6 +111,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutQuint  
@@ -104,6 +119,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutQuint  
@@ -111,6 +127,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInSine  
@@ -118,6 +135,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutSine  
@@ -125,6 +143,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutSine  
@@ -132,6 +151,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInExpo  
@@ -139,6 +159,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutExpo  
@@ -146,6 +167,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutExpo  
@@ -153,6 +175,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInCirc  
@@ -160,6 +183,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutCirc  
@@ -167,6 +191,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutCirc  
@@ -174,6 +199,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInBounce  
@@ -181,6 +207,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutBounce  
@@ -188,6 +215,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutBounce  
@@ -195,6 +223,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInBack  
@@ -202,6 +231,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutBack  
@@ -209,6 +239,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutBack  
@@ -216,6 +247,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInElastic  
@@ -223,6 +255,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutElastic  
@@ -230,6 +263,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutElastic  
@@ -237,6 +271,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### LinearD  
@@ -244,6 +279,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInQuadD  
@@ -251,6 +287,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutQuadD  
@@ -258,6 +295,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutQuadD  
@@ -265,6 +303,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInCubicD  
@@ -272,6 +311,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutCubicD  
@@ -279,6 +319,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutCubicD  
@@ -286,6 +327,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInQuartD  
@@ -293,6 +335,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutQuartD  
@@ -300,6 +343,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutQuartD  
@@ -307,6 +351,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInQuintD  
@@ -314,6 +359,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutQuintD  
@@ -321,6 +367,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutQuintD  
@@ -328,6 +375,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInSineD  
@@ -335,6 +383,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutSineD  
@@ -342,6 +391,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutSineD  
@@ -349,6 +399,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInExpoD  
@@ -356,6 +407,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutExpoD  
@@ -363,6 +415,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutExpoD  
@@ -370,6 +423,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInCircD  
@@ -377,6 +431,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutCircD  
@@ -384,6 +439,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutCircD  
@@ -391,6 +447,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInBounceD  
@@ -398,6 +455,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutBounceD  
@@ -405,6 +463,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutBounceD  
@@ -412,6 +471,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInBackD  
@@ -419,6 +479,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutBackD  
@@ -426,6 +487,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutBackD  
@@ -433,6 +495,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInElasticD  
@@ -440,6 +503,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseOutElasticD  
@@ -447,6 +511,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### EaseInOutElasticD  
@@ -454,6 +519,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### SpringD  
@@ -461,6 +527,7 @@
 반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### GetEasingFunction  
@@ -468,6 +535,7 @@
 반환 타입 - [Function](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Easing.Function)  
 
 ### 설명
+없음
 
 
 ### GetEasingFunctionDerivative  
@@ -475,45 +543,5 @@
 반환 타입 - [Function](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Easing.Function)  
 
 ### 설명
+없음
 
-
-### Equals (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
-
-### 설명
-
-
-### Finalize (상속)  
-엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
-
-### 설명
-
-
-### GetHashCode (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
-
-### 설명
-
-
-### GetType (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-반환 타입 - [Type](https://docs.microsoft.com/ko-kr/dotnet/api/System.Type?view=netframework-4.8)  
-
-### 설명
-
-
-### MemberwiseClone (상속)  
-엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
-반환 타입 - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
-
-### 설명
-
-
-### ToString (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-
-### 설명

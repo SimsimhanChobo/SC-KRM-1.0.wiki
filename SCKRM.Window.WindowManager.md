@@ -6,7 +6,7 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
-없음
+창 관련 메소드가 있는 클래스 입니다
 
 ## 프로퍼티
 ### currentProcess  
@@ -29,12 +29,16 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ## 필드
 없음  
 
+## 이벤트
+없음  
+
 ## 메소드
 ### GetWindowHandle (사용되지 않음)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [IntPtr](https://docs.microsoft.com/ko-kr/dotnet/api/System.IntPtr?view=netframework-4.8)  
 
 ### 설명
+없음
 
 
 ### GetWindowPos  
@@ -42,13 +46,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
 
 ### 설명
-
-
-### GetWindowPos  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
-
-### 설명
+현재 창 위치
 
 
 ### GetWindowSize  
@@ -56,6 +54,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
 
 ### 설명
+현재 창 크기
 
 
 ### GetClientSize  
@@ -63,6 +62,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
 
 ### 설명
+현재 클라이언트 크기
 
 
 ### SetWindowRect  
@@ -70,45 +70,5 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+창 Rect 정하기
 
-
-### Equals (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
-
-### 설명
-
-
-### Finalize (상속)  
-엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
-
-### 설명
-
-
-### GetHashCode (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
-
-### 설명
-
-
-### GetType (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-반환 타입 - [Type](https://docs.microsoft.com/ko-kr/dotnet/api/System.Type?view=netframework-4.8)  
-
-### 설명
-
-
-### MemberwiseClone (상속)  
-엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
-반환 타입 - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
-
-### 설명
-
-
-### ToString (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-
-### 설명

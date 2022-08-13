@@ -6,12 +6,15 @@
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
-없음
+렌더러를 관리하는 클래스 입니다
 
 ## 프로퍼티
 없음  
 
 ## 필드
+없음  
+
+## 이벤트
 없음  
 
 ## 메소드
@@ -20,6 +23,7 @@
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+새로고침 가능한 모든 오브젝트 새로고침
 
 
 ### AllRerender  
@@ -27,6 +31,7 @@
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+모든 렌더러 새로고침
 
 
 ### AllTextRerender  
@@ -34,6 +39,7 @@
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+모든 텍스트 렌더러 새로고침
 
 
 ### Refresh  
@@ -41,45 +47,5 @@
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
 ### 설명
+새로고침 가능한 특정 오브젝트들을 새로고침
 
-
-### Equals (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
-
-### 설명
-
-
-### Finalize (상속)  
-엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
-
-### 설명
-
-
-### GetHashCode (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
-
-### 설명
-
-
-### GetType (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-반환 타입 - [Type](https://docs.microsoft.com/ko-kr/dotnet/api/System.Type?view=netframework-4.8)  
-
-### 설명
-
-
-### MemberwiseClone (상속)  
-엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
-반환 타입 - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
-
-### 설명
-
-
-### ToString (상속)  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
-반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-
-### 설명
