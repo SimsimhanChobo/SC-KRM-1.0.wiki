@@ -11,7 +11,7 @@
 ### Message (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### Data (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [IDictionary](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.IDictionary?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -27,7 +27,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### InnerException (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -35,7 +35,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### TargetSite (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [MethodBase](https://docs.microsoft.com/ko-kr/dotnet/api/System.Reflection.MethodBase?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -43,7 +43,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### StackTrace (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -51,8 +51,8 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### HelpLink (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
-set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
+set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -60,8 +60,8 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### Source (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
-set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
+set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 ### 설명
 
@@ -69,7 +69,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ### RemoteStackTrace (상속)  
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
-get 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal)
+get 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal)  
 
 ### 설명
 
@@ -77,8 +77,8 @@ get 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/langua
 ### HResult (상속)  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
-get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)
-set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
+set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 
 ### 설명
 
@@ -86,7 +86,7 @@ set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 ### IsTransient (상속)  
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal)  
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
-get 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal)
+get 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal)  
 
 ### 설명
 
