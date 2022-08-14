@@ -14,8 +14,7 @@
 타입 - TMP_Text  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### infoText  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - TMP_Text  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### progressBar  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [ProgressBar](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.ProgressBar)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### removeButtonCanvasGroup  
@@ -41,8 +38,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [CanvasGroup](https://docs.unity3d.com/ScriptReference/CanvasGroup.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### asyncTask  
@@ -51,8 +47,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### asyncTaskIndex  
@@ -61,8 +56,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 
@@ -77,14 +71,12 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Cancel  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 

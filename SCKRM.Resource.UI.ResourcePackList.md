@@ -14,8 +14,7 @@
 타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.VerticalLayout)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### availableResourcePacksContentLayout  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.VerticalLayout)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### selectedResourcePacks  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [RectTransform](https://docs.unity3d.com/ScriptReference/RectTransform.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### availableResourcePacks  
@@ -41,8 +38,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [RectTransform](https://docs.unity3d.com/ScriptReference/RectTransform.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### selectedResourcePacksContent  
@@ -50,8 +46,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [RectTransform](https://docs.unity3d.com/ScriptReference/RectTransform.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### availableResourcePacksContent  
@@ -59,8 +54,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [RectTransform](https://docs.unity3d.com/ScriptReference/RectTransform.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 
@@ -69,8 +63,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 
@@ -82,22 +75,19 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Refresh  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### HideEvent  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 

@@ -14,8 +14,7 @@
 타입 - [AudioMixerGroup](https://docs.unity3d.com/ScriptReference/Audio.AudioMixerGroup.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### soundList  
@@ -23,7 +22,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [List\<SoundPlayer\>](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.Generic.List-1?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
 현재 재생되고 있는 사운드 리스트
 
 
@@ -32,7 +30,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [List\<NBSPlayer\>](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.Generic.List-1?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
 현재 재생되고 있는 NBS 리스트
 
 
@@ -42,16 +39,14 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### maxNBSCount  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 없음  
@@ -61,7 +56,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 모든 사운드 플레이어 새로고침
 
 
@@ -69,7 +63,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SoundPlayer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Sound.SoundPlayer)  
 
-### 설명
 소리를 재생합니다
 
 
@@ -77,7 +70,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 소리를 중지합니다
 
 
@@ -85,7 +77,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 모든 오디오를 중지
 
 
@@ -93,7 +84,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 모든 효과음 또는 BGM 중지
 
 
@@ -101,7 +91,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [NBSPlayer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NBS.NBSPlayer)  
 
-### 설명
 소리를 재생합니다
 
 
@@ -109,7 +98,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 NBS 중지
 
 
@@ -117,6 +105,5 @@ NBS 중지
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 모든 NBS 중지
 

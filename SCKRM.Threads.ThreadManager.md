@@ -14,8 +14,7 @@
 타입 - [List\<ThreadMetaData\>](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.Generic.List-1?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### mainThreadId  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isMainThread  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 ## 필드
 없음  
@@ -45,8 +42,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### threadChange  
@@ -55,8 +51,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### threadRemove  
@@ -65,182 +60,159 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 ## 메소드
 ### ThreadAddEventInvoke  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### ThreadRemoveEventInvoke  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### ThreadChangeEventInvoke  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### AllThreadRemove  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### ThreadAutoRemove  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTaskVoid  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
 
-### 설명
-없음
+설명 없음
 

@@ -14,8 +14,7 @@
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### textExtension  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### audioExtension  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### videoExtension  
@@ -41,8 +38,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### codeExtension  
@@ -50,8 +46,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### compressedExtension  
@@ -59,8 +54,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 ## 필드
 없음  
@@ -73,7 +67,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [NameSpaceIndexTypePathPair](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.NameSpaceIndexTypePathPair)  
 
-### 설명
 선택한 파일에 맞는 아이콘을 반환합니다
 
 
@@ -81,6 +74,5 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [NameSpaceIndexTypePathPair](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.NameSpaceIndexTypePathPair)  
 
-### 설명
 선택한 드라이브에 맞는 아이콘을 반환합니다
 

@@ -22,7 +22,6 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.T)  
 
-### 설명
 텍스트 파일에서 Json을 읽고 반환합니다
 
 
@@ -30,7 +29,6 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [TValue](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.TValue)  
 
-### 설명
 리소스팩에서 딕셔너리로 된 Json을 찾고 반환합니다
 
 
@@ -38,7 +36,6 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.T)  
 
-### 설명
 Json을 오브젝트로 변환합니다
 
 
@@ -46,6 +43,5 @@ Json을 오브젝트로 변환합니다
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
 오브젝트를 Json으로 변환합니다
 

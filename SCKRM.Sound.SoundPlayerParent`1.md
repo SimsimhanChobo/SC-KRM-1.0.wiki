@@ -16,8 +16,7 @@
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 
-### 설명
-없음
+설명 없음
 
 
 ### customSoundData  
@@ -26,8 +25,7 @@ set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 ### metaData  
@@ -36,8 +34,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 
-### 설명
-없음
+설명 없음
 
 
 ### key  
@@ -46,7 +43,6 @@ set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 재생할 사운드 키
 
 
@@ -56,7 +52,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 재생할 사운드 네임스페이스
 
 
@@ -66,7 +61,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 시간
 
 
@@ -76,7 +70,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 실제 시간
 
 
@@ -85,7 +78,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 곡의 길이
 
 
@@ -94,7 +86,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 곡의 실제 길이
 
 
@@ -104,7 +95,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 루프 가능 여부
 
 
@@ -114,7 +104,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 이 프레임에서 루프가 됬는지 여부
 
 
@@ -124,7 +113,6 @@ set 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 일시중지 여부
 
 
@@ -134,7 +122,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 피치
 
 
@@ -144,7 +131,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 템포
 
 
@@ -154,7 +140,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 속도
 
 
@@ -163,7 +148,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
 실제 속도
 
 
@@ -173,7 +157,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 볼륨
 
 
@@ -183,7 +166,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 최소 거리
 
 
@@ -193,7 +175,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 최대 거리
 
 
@@ -203,7 +184,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 스테레오
 
 
@@ -213,7 +193,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 공간
 
 
@@ -223,7 +202,6 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
 좌표
 
 
@@ -233,16 +211,14 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 타입 - [Action](https://docs.microsoft.com/ko-kr/dotnet/api/System.Action?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### _looped  
 엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 타입 - [Action](https://docs.microsoft.com/ko-kr/dotnet/api/System.Action?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 
@@ -253,8 +229,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 ### looped  
@@ -263,8 +238,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 ### onAudioFilterReadEvent  
@@ -273,22 +247,19 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 ## 메소드
 ### OnAudioFilterReadInvoke  
 엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Refresh  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 새로고침
 

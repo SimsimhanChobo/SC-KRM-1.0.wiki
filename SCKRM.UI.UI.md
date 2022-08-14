@@ -14,8 +14,7 @@
 타입 - [RectTransform](https://docs.unity3d.com/ScriptReference/RectTransform.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 ### rectTransform  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [RectTransform](https://docs.unity3d.com/ScriptReference/RectTransform.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 ### rectTransformTool  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformTool)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 ### graphic  
@@ -41,8 +38,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Graphic](https://docs.unity3d.com/ScriptReference/UI.Graphic.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
-### 설명
-없음
+설명 없음
 
 
 

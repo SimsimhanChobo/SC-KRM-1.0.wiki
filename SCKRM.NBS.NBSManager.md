@@ -22,6 +22,5 @@ NBS 파일 관련 메소드가 있는 클래스 입니다
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [NBSFile](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NBS.NBSFile)  
 
-### 설명
 NBS 파일을 불러옵니다
 

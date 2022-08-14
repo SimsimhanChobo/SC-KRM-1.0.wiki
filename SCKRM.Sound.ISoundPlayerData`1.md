@@ -14,8 +14,7 @@
 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
-없음
+설명 없음
 
 
 ### customSoundData  
@@ -24,8 +23,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
-없음
+설명 없음
 
 
 ### metaData  
@@ -33,8 +31,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [MetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Sound.MetaData)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
-### 설명
-없음
+설명 없음
 
 ## 필드
 없음  

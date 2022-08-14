@@ -14,8 +14,7 @@
 타입 - [Process](https://docs.microsoft.com/ko-kr/dotnet/api/System.Diagnostics.Process?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### currentHandle  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [IntPtr](https://docs.microsoft.com/ko-kr/dotnet/api/System.IntPtr?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 ## 필드
 없음  
@@ -37,15 +35,13 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [IntPtr](https://docs.microsoft.com/ko-kr/dotnet/api/System.IntPtr?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### GetWindowPos  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
 
-### 설명
 현재 창 위치
 
 
@@ -53,7 +49,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
 
-### 설명
 현재 창 크기
 
 
@@ -61,7 +56,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Vector2Int](https://docs.unity3d.com/ScriptReference/Vector2Int.html)  
 
-### 설명
 현재 클라이언트 크기
 
 
@@ -69,6 +63,5 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 창 Rect 정하기
 

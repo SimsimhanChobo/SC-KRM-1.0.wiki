@@ -14,7 +14,6 @@
 타입 - [Int16](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int16?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 레이어 인덱스
 
 
@@ -23,7 +22,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 악기
 
 
@@ -32,7 +30,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 키
 
 
@@ -41,7 +38,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 음
 
 
@@ -50,7 +46,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 패닝
 
 
@@ -59,7 +54,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Int16](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int16?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 피치
 
 ## 필드

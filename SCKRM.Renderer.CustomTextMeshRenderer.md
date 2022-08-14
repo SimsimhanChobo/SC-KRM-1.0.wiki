@@ -14,8 +14,7 @@
 타입 - [TextMesh](https://docs.unity3d.com/ScriptReference/TextMesh.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 

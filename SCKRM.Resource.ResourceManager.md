@@ -14,8 +14,7 @@
 타입 - [List\<String\>](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.Generic.List-1?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### textureExtension  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### textExtension  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### audioExtension  
@@ -41,8 +38,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### videoExtension  
@@ -50,8 +46,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isInitialLoadPackTexturesEnd  
@@ -60,8 +55,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isInitialLoadSpriteEnd  
@@ -70,8 +64,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isInitialLoadAudioEnd  
@@ -80,8 +73,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isAudioReset  
@@ -90,8 +82,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isInitialLoadLanguageEnd  
@@ -100,8 +91,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 
 ### isResourceRefesh  
@@ -110,80 +100,70 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 ## 필드
 ### defaultNameSpace  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### assetsPath  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### texturePath  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### soundPath  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### nbsPath  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### languagePath  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### settingsPath  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### resourceRefreshAsyncTask  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
 
-### 설명
-없음
+설명 없음
 
 
 ### resourceRefreshDetailedAsyncTask  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 ### audioResetEnd  
@@ -192,16 +172,14 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
-없음
+설명 없음
 
 ## 메소드
 ### ResourceRefresh  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTask  
 
-### 설명
-리소스 새로고침 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
+리소스 새로고침 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
 Resource refresh (Since the Unity API is used, we need to run it on the main thread)
 
 
@@ -209,8 +187,7 @@ Resource refresh (Since the Unity API is used, we need to run it on the main thr
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-찌꺼기를 삭제합니다  
+찌꺼기를 삭제합니다  
 delete garbage
 
 
@@ -218,7 +195,6 @@ delete garbage
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTaskVoid  
 
-### 설명
 오디오를 리셋합니다
 
 
@@ -226,8 +202,7 @@ delete garbage
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-합쳐진 텍스쳐의 경로를 찾아서 반환합니다  
+합쳐진 텍스쳐의 경로를 찾아서 반환합니다  
 Finds the path of the merged texture and returns it
 
 
@@ -235,8 +210,7 @@ Finds the path of the merged texture and returns it
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)  
 
-### 설명
-합쳐진 텍스쳐를 반환합니다  
+합쳐진 텍스쳐를 반환합니다  
 Returns the merged texture
 
 
@@ -244,8 +218,7 @@ Returns the merged texture
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Rect](https://docs.unity3d.com/ScriptReference/Rect.html)  
 
-### 설명
-합쳐진 텍스쳐의 Rect를 반환합니다  
+합쳐진 텍스쳐의 Rect를 반환합니다  
 Returns a Rect of the merged texture.
 
 
@@ -253,7 +226,6 @@ Returns a Rect of the merged texture.
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Sprite[]](https://docs.unity3d.com/ScriptReference/Sprite[].html)  
 
-### 설명
 스프라이트 리스트에서 스프라이트를 찾고 반환합니다
 
 
@@ -261,8 +233,7 @@ Returns a Rect of the merged texture.
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-리소스팩에서 언어를 검색하고 반환합니다  
+리소스팩에서 언어를 검색하고 반환합니다  
 It can be executed even if it is not in the initial loading and play mode
 
 
@@ -270,8 +241,7 @@ It can be executed even if it is not in the initial loading and play mode
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SoundData\<SoundMetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
 
-### 설명
-리소스팩에서 사운드 데이터를 찾고 반환합니다  
+리소스팩에서 사운드 데이터를 찾고 반환합니다  
 Finds and returns sound data from resource packs
 
 
@@ -279,8 +249,7 @@ Finds and returns sound data from resource packs
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SoundData\<NBSMetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
 
-### 설명
-리소스팩에서 NBS 데이터를 찾고 반환합니다  
+리소스팩에서 NBS 데이터를 찾고 반환합니다  
 Finds and returns sound data from resource packs
 
 
@@ -288,8 +257,7 @@ Finds and returns sound data from resource packs
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)  
 
-### 설명
-이미지 파일을 Texture2D 타입으로 가져옵니다  
+이미지 파일을 Texture2D 타입으로 가져옵니다  
 Import image files as Texture2D type
 
 
@@ -297,11 +265,10 @@ Import image files as Texture2D type
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTask<Texture2D>  
 
-### 설명
-이미지 파일을 Texture2D 타입으로 비동기로 가져옵니다  
-다양한 포맷을 지원하며 이중엔 SC KRM이 지원하는 포맷과 유니티가 지원하는 포맷도 있습니다  
-  
-Asynchronously import an image file as a Texture2D type.  
+이미지 파일을 Texture2D 타입으로 비동기로 가져옵니다  
+다양한 포맷을 지원하며 이중엔 SC KRM이 지원하는 포맷과 유니티가 지원하는 포맷도 있습니다  
+  
+Asynchronously import an image file as a Texture2D type.  
 Various formats are supported. Among them, there are formats supported by SC KRM and formats supported by Unity.
 
 
@@ -309,8 +276,7 @@ Various formats are supported. Among them, there are formats supported by SC KRM
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Sprite](https://docs.unity3d.com/ScriptReference/Sprite.html)  
 
-### 설명
-텍스쳐를 스프라이트로 변환합니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
+텍스쳐를 스프라이트로 변환합니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
 Convert texture to sprite (Since the Unity API is used, we need to run it on the main thread)
 
 
@@ -318,8 +284,7 @@ Convert texture to sprite (Since the Unity API is used, we need to run it on the
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Sprite[]](https://docs.unity3d.com/ScriptReference/Sprite[].html)  
 
-### 설명
-이미지 파일을 스프라이트로 가져옵니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다.)  
+이미지 파일을 스프라이트로 가져옵니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다.)  
 Import image files as sprites (Since the Unity API is used, we need to run it on the main thread)
 
 
@@ -327,8 +292,7 @@ Import image files as sprites (Since the Unity API is used, we need to run it on
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-텍스트 파일을 string 타입으로 가져옵니다  
+텍스트 파일을 string 타입으로 가져옵니다  
 Import text file as string type
 
 
@@ -336,8 +300,7 @@ Import text file as string type
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTask<AudioClip>  
 
-### 설명
-오디오 파일을 오디오 클립으로 가져옵니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
+오디오 파일을 오디오 클립으로 가져옵니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
 Import audio files as audio clips (Since the Unity API is used, we need to run it on the main thread)
 
 
@@ -345,8 +308,7 @@ Import audio files as audio clips (Since the Unity API is used, we need to run i
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 
-### 설명
-로드 된 오디오 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
+로드 된 오디오 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded audio keys (manually find in the default resource pack if not playing or not initially loaded)
 
 
@@ -354,8 +316,7 @@ Get the list of loaded audio keys (manually find in the default resource pack if
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 
-### 설명
-로드 된 NBS 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
+로드 된 NBS 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded nbs keys (manually find in the default resource pack if not playing or not initially loaded)
 
 
@@ -363,8 +324,7 @@ Get the list of loaded nbs keys (manually find in the default resource pack if n
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 
-### 설명
-로드 된 스프라이트 타입 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
+로드 된 스프라이트 타입 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded sprite type (manually find in the default resource pack if not playing or not initially loaded)
 
 
@@ -372,8 +332,7 @@ Get the list of loaded sprite type (manually find in the default resource pack i
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 
-### 설명
-로드 된 스프라이트 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
+로드 된 스프라이트 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded sprite keys (manually find in the default resource pack if not playing or not initially loaded)
 
 
@@ -381,8 +340,7 @@ Get the list of loaded sprite keys (manually find in the default resource pack i
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
 
-### 설명
-로드 된 언어 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
+로드 된 언어 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded language keys (manually find in the default resource pack if not playing or not initially loaded)
 
 
@@ -390,8 +348,7 @@ Get the list of loaded language keys (manually find in the default resource pack
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
-### 설명
-파일들에 특정 확장자가 있으면 true를 반환합니다  
+파일들에 특정 확장자가 있으면 true를 반환합니다  
 Returns true if files have a specific extension
 
 
@@ -399,8 +356,7 @@ Returns true if files have a specific extension
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-텍스트에서 네임스페이스를 분리하고 네임스페이스를 반환합니다.  
+텍스트에서 네임스페이스를 분리하고 네임스페이스를 반환합니다.  
 Detach a namespace from text and return the namespace.
 
 
@@ -408,8 +364,7 @@ Detach a namespace from text and return the namespace.
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-텍스트에서 텍스쳐 타입을 분리하고 타입을 반환합니다.  
+텍스트에서 텍스쳐 타입을 분리하고 타입을 반환합니다.  
 Detach a namespace from text and return the namespace.
 
 
@@ -417,8 +372,7 @@ Detach a namespace from text and return the namespace.
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Color](https://docs.unity3d.com/ScriptReference/Color.html)  
 
-### 설명
-텍스쳐의 평균 색상을 구합니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
+텍스쳐의 평균 색상을 구합니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
 Gets the average color of a texture (Since the Unity API is used, we need to run it on the main thread)
 
 
@@ -426,24 +380,21 @@ Gets the average color of a texture (Since the Unity API is used, we need to run
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)  
 
-### 설명
-없음
+설명 없음
 
 
 ### TextureFromColor  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)  
 
-### 설명
-없음
+설명 없음
 
 
 ### SpriteFromColor  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Sprite](https://docs.unity3d.com/ScriptReference/Sprite.html)  
 
-### 설명
-색상을 스프라이트로 변환합니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
+색상을 스프라이트로 변환합니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다)  
 Convert color to sprite (Since the Unity API is used, we need to run it on the main thread)
 
 
@@ -451,38 +402,33 @@ Convert color to sprite (Since the Unity API is used, we need to run it on the m
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
 
-### 설명
-없음
+설명 없음
 
 
 ### CreateSoundData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
 
-### 설명
-없음
+설명 없음
 
 
 ### CreateSoundMetaData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SoundMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### CreateNBSMetaData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [NBSMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.NBSMetaData)  
 
-### 설명
-없음
+설명 없음
 
 
 ### <SetAudio>g__soundMetaDataCreateFunc|81_0  
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTask<SoundMetaData>  
 
-### 설명
-없음
+설명 없음
 

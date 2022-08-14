@@ -16,32 +16,28 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [JRect](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JRect)  
 
-### 설명
-없음
+설명 없음
 
 
 ### pivot  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [JVector2](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JVector2)  
 
-### 설명
-없음
+설명 없음
 
 
 ### pixelsPerUnit  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### border  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [JVector4](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JVector4)  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 없음  
@@ -51,14 +47,12 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### PixelsPreUnitMinSet  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 

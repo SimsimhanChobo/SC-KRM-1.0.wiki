@@ -16,24 +16,21 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### nameSpace  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### replace  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [ReplaceOldNewPair[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.ReplaceOldNewPair[])  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 없음  

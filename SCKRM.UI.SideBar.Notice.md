@@ -14,8 +14,7 @@
 타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.VerticalLayout)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### childSizeFitter  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [ChildSizeFitter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.ChildSizeFitter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### removeButtonCanvasGroup  
@@ -32,8 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [CanvasGroup](https://docs.unity3d.com/ScriptReference/CanvasGroup.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### icon  
@@ -41,8 +38,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### nameText  
@@ -50,8 +46,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### infoText  
@@ -59,8 +54,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 

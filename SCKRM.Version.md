@@ -16,24 +16,21 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [UInt64](https://docs.microsoft.com/ko-kr/dotnet/api/System.UInt64?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### minor  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [UInt64](https://docs.microsoft.com/ko-kr/dotnet/api/System.UInt64?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### patch  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [UInt64](https://docs.microsoft.com/ko-kr/dotnet/api/System.UInt64?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 없음  

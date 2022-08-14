@@ -22,8 +22,7 @@ no scene
 add 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 remove 접근자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 
-### 설명
-없음
+설명 없음
 
 ## 메소드
 없음  

@@ -14,7 +14,6 @@ NBS 노트
 타입 - [Int16](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int16?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 노트 위치
 
 
@@ -23,7 +22,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [List\<NBSNoteMetaData\>](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.Generic.List-1?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 노트 메타데이터
 
 ## 필드

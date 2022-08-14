@@ -23,6 +23,5 @@
 엑세스 한정자 - [protected](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/protected)  
 반환 타입 - [TValue](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.TValue)  
 
-### 설명
-없음
+설명 없음
 

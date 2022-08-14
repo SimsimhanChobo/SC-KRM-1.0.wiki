@@ -16,32 +16,28 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [Int32](https://docs.microsoft.com/ko-kr/dotnet/api/System.Int32?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Down  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Alway  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)  
 
-### 설명
-없음
+설명 없음
 
 
 ### Up  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
 타입 - [InputType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Input.InputType)  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 없음  

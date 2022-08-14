@@ -14,8 +14,7 @@
 타입 - [CanvasRenderer](https://docs.unity3d.com/ScriptReference/CanvasRenderer.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 ### targetGraphic  
@@ -23,8 +22,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Graphic](https://docs.unity3d.com/ScriptReference/UI.Graphic.html)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
-없음
+설명 없음
 
 
 
@@ -39,14 +37,12 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Color](https://docs.unity3d.com/ScriptReference/Color.html)  
 
-### 설명
-없음
+설명 없음
 
 
 ### GetReadbilityColor  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Color](https://docs.unity3d.com/ScriptReference/Color.html)  
 
-### 설명
-없음
+설명 없음
 

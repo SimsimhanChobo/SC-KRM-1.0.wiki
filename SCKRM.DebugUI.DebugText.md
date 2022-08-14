@@ -14,7 +14,6 @@ F3 디버그 모드의 텍스트를 관리하는 클래스 입니다
 타입 - [FastString](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Text.FastString)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
 F3 디버그 모드의 왼쪽 텍스트를 표시하기 위한 FastString 인스턴스를 가져옵니다
 
 
@@ -23,7 +22,6 @@ F3 디버그 모드의 왼쪽 텍스트를 표시하기 위한 FastString 인스
 타입 - [FastString](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Text.FastString)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
 F3 디버그 모드의 오른쪽 텍스트를 표시하기 위한 FastString 인스턴스를 가져옵니다
 
 
@@ -32,7 +30,6 @@ F3 디버그 모드의 오른쪽 텍스트를 표시하기 위한 FastString 인
 타입 - TMP_Text  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 왼쪽 텍스트 컴포넌트를 가져옵니다
 
 
@@ -41,7 +38,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - TMP_Text  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
-### 설명
 오른쪽 텍스트 컴포넌트를 가져옵니다
 
 
@@ -56,7 +52,6 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
 F3 디버그 모드의 왼쪽 텍스트가 새로고침될때 호출되는 이벤트입니다
 
 
@@ -66,7 +61,6 @@ F3 디버그 모드의 왼쪽 텍스트가 새로고침될때 호출되는 이�
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-### 설명
 F3 디버그 모드의 오른쪽 텍스트가 새로고침될때 호출되는 이벤트입니다
 
 ## 메소드
@@ -74,7 +68,6 @@ F3 디버그 모드의 오른쪽 텍스트가 새로고침될때 호출되는 �
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 왼쪽 텍스트를 새로고칩니다
 
 
@@ -82,7 +75,6 @@ F3 디버그 모드의 오른쪽 텍스트가 새로고침될때 호출되는 �
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
 모든 텍스트를 새로고칩니다
 
 
@@ -90,14 +82,13 @@ F3 디버그 모드의 오른쪽 텍스트가 새로고침될때 호출되는 �
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-라벨을 만듭니다  
-  
-예시 코드:  
-```C#  
-LabelValue("Delta Time", Kernel.deltaTime, fastString);  
-//결과: Delta Time - 0.016666666  
-```  
+라벨을 만듭니다  
+  
+예시 코드:  
+```C#  
+LabelValue("Delta Time", Kernel.deltaTime, fastString);  
+//결과: Delta Time - 0.016666666  
+```  
 
 
 
@@ -105,14 +96,12 @@ LabelValue("Delta Time", Kernel.deltaTime, fastString);
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### <Awake>g__RightDebug|19_1  
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 

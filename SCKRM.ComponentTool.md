@@ -22,14 +22,12 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.T)  
 
-### 설명
-없음
+설명 없음
 
 
 ### GetComponentsInChildrenFieldSave  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [T[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.T[])  
 
-### 설명
-없음
+설명 없음
 

@@ -16,24 +16,21 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [FilterMode](https://docs.unity3d.com/ScriptReference/FilterMode.html)  
 
-### 설명
-없음
+설명 없음
 
 
 ### mipmapUse  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 
-### 설명
-없음
+설명 없음
 
 
 ### compressionType  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [CompressionType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.CompressionType)  
 
-### 설명
-없음
+설명 없음
 
 ## 이벤트
 없음  
