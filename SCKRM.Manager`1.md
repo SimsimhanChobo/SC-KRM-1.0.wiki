@@ -7,7 +7,18 @@
 [제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where T : [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)   
 
 ## 설명
-싱글톤을 자동화하는 클래스 입니다
+싱글톤을 자동화하는 클래스 입니다  
+
+예시 코드:  
+```C#
+void Awake()
+{
+  if (SingletonCheck(this))
+  {
+    //your code...
+  }
+}
+```
 
 ## 프로퍼티
 ### instance  
