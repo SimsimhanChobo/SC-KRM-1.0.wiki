@@ -20,7 +20,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### replace  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [ReplaceOldNewPair[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.ReplaceOldNewPair[])  
+타입 - [ReplaceOldNewPair[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.ReplaceOldNewPair)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 

@@ -65,7 +65,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 
 ### allExtensionFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter[])  
+타입 - [ExtensionFilter[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 

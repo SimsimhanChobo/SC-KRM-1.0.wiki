@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### projectSettingSLCList  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [SaveLoadClass[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.SaveLoad.SaveLoadClass[])  
+타입 - [SaveLoadClass[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.SaveLoad.SaveLoadClass)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 

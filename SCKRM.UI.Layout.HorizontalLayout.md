@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### childXPoses  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [Single[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single[]?view=netframework-4.8)  
+타입 - [Single[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private)  
 

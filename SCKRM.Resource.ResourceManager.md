@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### textureExtension  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -27,7 +27,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### textExtension  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -35,7 +35,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### audioExtension  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -43,7 +43,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### videoExtension  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -224,7 +224,7 @@ Returns a Rect of the merged texture.
 
 ### SearchSprites  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Sprite[]](https://docs.unity3d.com/ScriptReference/Sprite[].html)  
+반환 타입 - [Sprite[]](https://docs.unity3d.com/ScriptReference/Sprite.html)  
 
 스프라이트 리스트에서 스프라이트를 찾고 반환합니다
 
@@ -282,7 +282,7 @@ Convert texture to sprite (Since the Unity API is used, we need to run it on the
 
 ### GetSprites  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Sprite[]](https://docs.unity3d.com/ScriptReference/Sprite[].html)  
+반환 타입 - [Sprite[]](https://docs.unity3d.com/ScriptReference/Sprite.html)  
 
 이미지 파일을 스프라이트로 가져옵니다 (Unity API를 사용하기 때문에 메인 스레드에서 실행해야 합니다.)  
 Import image files as sprites (Since the Unity API is used, we need to run it on the main thread)
@@ -306,7 +306,7 @@ Import audio files as audio clips (Since the Unity API is used, we need to run i
 
 ### GetSoundDataKeys  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 로드 된 오디오 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded audio keys (manually find in the default resource pack if not playing or not initially loaded)
@@ -314,7 +314,7 @@ Get the list of loaded audio keys (manually find in the default resource pack if
 
 ### GetNBSDataKeys  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 로드 된 NBS 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded nbs keys (manually find in the default resource pack if not playing or not initially loaded)
@@ -322,7 +322,7 @@ Get the list of loaded nbs keys (manually find in the default resource pack if n
 
 ### GetSpriteTypes  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 로드 된 스프라이트 타입 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded sprite type (manually find in the default resource pack if not playing or not initially loaded)
@@ -330,7 +330,7 @@ Get the list of loaded sprite type (manually find in the default resource pack i
 
 ### GetSpriteKeys  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 로드 된 스프라이트 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded sprite keys (manually find in the default resource pack if not playing or not initially loaded)
@@ -338,7 +338,7 @@ Get the list of loaded sprite keys (manually find in the default resource pack i
 
 ### GetLanguageKeys  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String[]?view=netframework-4.8)  
+반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 로드 된 언어 키 리스트를 가져옵니다 (플레이 중이 아니거나, 초기 로딩이 안되어있다면 기본 리소스팩에서 수동으로 찾습니다)  
 Get the list of loaded language keys (manually find in the default resource pack if not playing or not initially loaded)

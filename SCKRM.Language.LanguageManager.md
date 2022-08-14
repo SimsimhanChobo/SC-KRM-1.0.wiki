@@ -41,7 +41,7 @@ After importing the language file from the resource pack, it finds and returns t
 
 ### GetLanguages  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Language[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/.Language[])  
+반환 타입 - [Language[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/.Language)  
 
 언어 리스트를 가져옵니다  
 Get a list of languages

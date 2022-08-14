@@ -28,7 +28,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### sounds  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [MetaData[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.MetaData[])  
+타입 - [MetaData[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.MetaData)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음

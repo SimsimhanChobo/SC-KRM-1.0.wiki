@@ -37,7 +37,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 
 ### refreshableObjects  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [IRefreshable[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.IRefreshable[])  
+타입 - [IRefreshable[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.IRefreshable)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 설명 없음
