@@ -1,4 +1,4 @@
-# ImageLoader
+# ImageLoader (사용되지 않음 'Use AsyncImageLoader instead')
 네임스페이스 - SCKRM.Resource  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
@@ -18,14 +18,14 @@
 없음  
 
 ## 메소드
-### LoadTGA (사용되지 않음)  
+### LoadTGA (사용되지 않음 'Use AsyncImageLoader.LoadImage instead')  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)  
 
 설명 없음
 
 
-### LoadDDS (사용되지 않음)  
+### LoadDDS (사용되지 않음 'Use AsyncImageLoader.LoadImage instead')  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Texture2D](https://docs.unity3d.com/ScriptReference/Texture2D.html)  
 

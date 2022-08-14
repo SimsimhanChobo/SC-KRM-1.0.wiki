@@ -31,7 +31,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 없음  
 
 ## 메소드
-### GetWindowHandle (사용되지 않음)  
+### GetWindowHandle (사용되지 않음 'You can now get the main window handle from the process class. Use only when you can't bring it')  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [IntPtr](https://docs.microsoft.com/ko-kr/dotnet/api/System.IntPtr?view=netframework-4.8)  
 

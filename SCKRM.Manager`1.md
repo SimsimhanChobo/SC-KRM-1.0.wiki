@@ -8,16 +8,16 @@
 
 ## 설명
 싱글톤을 자동화하는 클래스 입니다  
-
-예시 코드:  
-```C#
-void Awake()
-{
-  if (SingletonCheck(this))
-  {
-    //your code...
-  }
-}
+  
+예시 코드:    
+```C#  
+void Awake()  
+{  
+    if (SingletonCheck(this))  
+    {  
+        //your code...  
+    }  
+}  
 ```
 
 ## 프로퍼티

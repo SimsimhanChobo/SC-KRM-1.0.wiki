@@ -1,4 +1,4 @@
-# OldTargetSizeFitter
+# OldTargetSizeFitter (사용되지 않음 'Use TargetSizeFitter instead')
 네임스페이스 - SCKRM.UI  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
