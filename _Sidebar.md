@@ -39,6 +39,8 @@
   * [VideoManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.VideoManager)
   * Window
     * [WindowManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Window.WindowManager)
+  * VM
+    * [VirtualMachineDetector](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.VM.VirtualMachineDetector)
   * Tooltip
     * [Tooltip](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Tooltip.Tooltip)
     * [TooltipManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Tooltip.TooltipManager)
