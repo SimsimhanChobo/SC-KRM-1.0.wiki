@@ -31,3 +31,10 @@
 
 프로세서를 확인하는 방식으로 가상 머신을 감지합니다
 
+
+### FileDetection  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+반환 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
+
+폴더 / 파일을 확인하는 방식으로 가상 머신을 감지합니다
+
