@@ -1,8 +1,8 @@
-# ArrayTool
-네임스페이스 - SCKRM  
+# CommandLanguage
+네임스페이스 - SCKRM.Command  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ArrayTool](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.ArrayTool)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CommandLanguage](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.CommandLanguage)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
@@ -18,9 +18,9 @@
 없음  
 
 ## 메소드
-### CloseValue  
+### SearchLanguage  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 설명 없음
 
