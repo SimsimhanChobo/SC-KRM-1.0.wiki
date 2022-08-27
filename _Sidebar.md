@@ -2,6 +2,10 @@
 
 * SCKRM
   * [AnniversaryManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AnniversaryManager)
+  * [AwakenAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AwakenAttribute)
+  * [AwakenManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AwakenManager)
+  * [StartenAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.StartenAttribute)
+  * [StartenManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.StartenManager)
   * [CommandAutocompleteText](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.CommandAutocompleteText)
   * [SetNameAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.SetNameAttribute)
   * [NotNullAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NotNullAttribute)
@@ -81,6 +85,7 @@
     * [BeatValuePairAniListVector3](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.BeatValuePairAniListVector3)
     * [BeatValuePairAniListVector4](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.BeatValuePairAniListVector4)
     * [BeatValuePairAniListColor](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.BeatValuePairAniListColor)
+    * [BeatValuePairAniListColor32](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.BeatValuePairAniListColor32)
     * [BeatValuePairAniListRect](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.BeatValuePairAniListRect)
     * [IBeatValuePair\<TValue\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.IBeatValuePair`1)
     * [IBeatValuePairAni\<TValue\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.IBeatValuePairAni`1)
