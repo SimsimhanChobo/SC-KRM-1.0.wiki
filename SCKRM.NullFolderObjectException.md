@@ -1,8 +1,8 @@
-# NullObjectException
+# NullFolderObjectException
 네임스페이스 - SCKRM  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [NullObjectException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullObjectException)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [NullFolderObjectException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullFolderObjectException)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Exception](https://docs.microsoft.com/ko-kr/dotnet/api/System.Exception?view=netframework-4.8)  
 
 ## 설명

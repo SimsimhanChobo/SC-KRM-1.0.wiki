@@ -24,7 +24,7 @@
   * [NotPlayModeMethodException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NotPlayModeMethodException)
   * [NotPlayModePropertyException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NotPlayModePropertyException)
   * [NotInitialLoadEndMethodException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NotInitialLoadEndMethodException)
-  * [NullObjectException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullObjectException)
+  * [NullFolderObjectException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullFolderObjectException)
   * [NullResourceObjectException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullResourceObjectException)
   * [NullSceneException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullSceneException)
   * [NullScriptMethodException](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NullScriptMethodException)
