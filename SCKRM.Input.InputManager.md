@@ -34,6 +34,14 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 강제 인풋 락
 
 
+### loadingInputLock  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+
+로딩 인풋 락
+
+
 ### inputLockDenyEmpty  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
