@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [AwakenAttribute](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AwakenAttribute)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [AwakenAttribute](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.AwakenAttribute)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Attribute](https://docs.microsoft.com/ko-kr/dotnet/api/System.Attribute?view=netframework-4.8)  
 
 ## 설명

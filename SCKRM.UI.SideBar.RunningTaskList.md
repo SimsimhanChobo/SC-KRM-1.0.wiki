@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.UI.SideBar  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RunningTaskList](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.SideBar.RunningTaskList)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UI](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.UI)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RunningTaskList](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.SideBar.RunningTaskList)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UI](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.UI)  
 
 ## 설명
 없음

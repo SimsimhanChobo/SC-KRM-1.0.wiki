@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Object  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [interface](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/interface)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IObjectPooling](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Object.IObjectPooling)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IObjectPooling](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Object.IObjectPooling)  
 
 ## 설명
 오브젝트 풀링 인터페이스
@@ -28,7 +28,7 @@ set 접근자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/langua
 
 ### refreshableObjects  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [IRefreshable[]](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.IRefreshable)  
+타입 - [IRefreshable[]](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.IRefreshable)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
 설명 없음

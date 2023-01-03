@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.UI.Overlay.MessageBox  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [MessageBoxManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Overlay.MessageBox.MessageBoxManager)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIManager\<MessageBoxManager\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.UIManager`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [MessageBoxManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Overlay.MessageBox.MessageBoxManager)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIManager\<MessageBoxManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.UIManager`1)  
 
 ## 설명
 메시지 박스를 관리하는 클래스 입니다

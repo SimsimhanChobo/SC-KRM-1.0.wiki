@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.Sound  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SoundManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Sound.SoundManager)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<SoundManager\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Manager`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SoundManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Sound.SoundManager)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<SoundManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)  
 
 ## 설명
 사운드를 관리하는 클래스 입니다
@@ -48,6 +48,8 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 설명 없음
 
+
+
 ## 이벤트
 없음  
 
@@ -61,7 +63,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### PlaySound  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [SoundPlayer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Sound.SoundPlayer)  
+반환 타입 - [SoundPlayer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Sound.SoundPlayer)  
 
 소리를 재생합니다
 
@@ -89,7 +91,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### PlayNBS  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [NBSPlayer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.NBS.NBSPlayer)  
+반환 타입 - [NBSPlayer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.NBS.NBSPlayer)  
 
 소리를 재생합니다
 

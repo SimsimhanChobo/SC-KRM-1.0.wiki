@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.FileDialog  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [struct](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/builtin-types/struct)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ValueType](https://docs.microsoft.com/ko-kr/dotnet/api/System.ValueType?view=netframework-4.8)  
 
 ## 설명
@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### allFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### videoFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -27,7 +27,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### textFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -35,7 +35,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### pictureFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -43,7 +43,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### musicFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -51,7 +51,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### compressFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -59,7 +59,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### codeFileFilter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.FileDialog.ExtensionFilter)  
+타입 - [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 설명 없음
@@ -67,7 +67,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### label  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [NameSpacePathPair](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.NameSpacePathPair)  
+타입 - [NameSpacePathPair](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.NameSpacePathPair)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음

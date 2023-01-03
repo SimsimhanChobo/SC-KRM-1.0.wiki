@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Resource  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ResourceManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.ResourceManager)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ResourceManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.ResourceManager)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
@@ -154,14 +154,14 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 
 ### resourceRefreshAsyncTask  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
+타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.AsyncTask)  
 
 설명 없음
 
 
 ### resourceRefreshDetailedAsyncTask  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
+타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.AsyncTask)  
 
 설명 없음
 
@@ -249,7 +249,7 @@ It can be executed even if it is not in the initial loading and play mode
 
 ### SearchSoundData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [SoundData\<SoundMetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
+반환 타입 - [SoundData\<SoundMetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundData`1)  
 
 리소스팩에서 사운드 데이터를 찾고 반환합니다  
 Finds and returns sound data from resource packs
@@ -257,7 +257,7 @@ Finds and returns sound data from resource packs
 
 ### SearchNBSData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [SoundData\<NBSMetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
+반환 타입 - [SoundData\<NBSMetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundData`1)  
 
 리소스팩에서 NBS 데이터를 찾고 반환합니다  
 Finds and returns sound data from resource packs
@@ -410,33 +410,33 @@ Convert color to sprite (Since the Unity API is used, we need to run it on the m
 
 ### CreateSoundData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
+반환 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundData`1)  
 
 설명 없음
 
 
 ### CreateSoundData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundData`1)  
+반환 타입 - [SoundData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundData`1)  
 
 설명 없음
 
 
 ### CreateSoundMetaData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [SoundMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SoundMetaData)  
+반환 타입 - [SoundMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundMetaData)  
 
 설명 없음
 
 
 ### CreateNBSMetaData  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [NBSMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.NBSMetaData)  
+반환 타입 - [NBSMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.NBSMetaData)  
 
 설명 없음
 
 
-### <SetAudio>g__soundMetaDataCreateFunc|85_0  
+### <SetAudio>g__soundMetaDataCreateFunc|86_0  
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTask<SoundMetaData>  
 

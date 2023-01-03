@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.Renderer  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CustomImageRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomImageRenderer)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CustomImageRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomImageRenderer)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
 
 ## 설명
 이미지 렌더러

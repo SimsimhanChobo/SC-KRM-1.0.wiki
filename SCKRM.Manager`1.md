@@ -2,9 +2,9 @@
 네임스페이스 - SCKRM  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [Manager\<T\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Manager`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [Manager\<T\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
-[제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where T : [Manager\<T\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Manager`1)   
+[제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where T : [Manager\<T\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)   
 
 ## 설명
 싱글톤을 자동화하는 클래스 입니다  
@@ -23,7 +23,7 @@ void Awake()
 ## 프로퍼티
 ### instance  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [T](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.T)  
+타입 - [T](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 

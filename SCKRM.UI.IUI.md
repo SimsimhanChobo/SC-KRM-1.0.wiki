@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.UI  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [interface](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/interface)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IUI](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.IUI)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IUI](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.IUI)  
 
 ## 설명
 없음
@@ -26,7 +26,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### rectTransformTool  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformTool)  
+타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformTool)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 
 설명 없음

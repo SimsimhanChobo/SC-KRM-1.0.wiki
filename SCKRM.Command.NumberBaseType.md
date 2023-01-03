@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Command  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [struct](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/builtin-types/struct)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.NumberBaseType)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.NumberBaseType)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Enum](https://docs.microsoft.com/ko-kr/dotnet/api/System.Enum?view=netframework-4.8)  
 
 ## 설명
@@ -21,28 +21,28 @@
 
 ### none  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
-타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.NumberBaseType)  
+타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.NumberBaseType)  
 
 설명 없음
 
 
 ### world  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
-타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.NumberBaseType)  
+타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.NumberBaseType)  
 
 설명 없음
 
 
 ### offset  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
-타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.NumberBaseType)  
+타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.NumberBaseType)  
 
 설명 없음
 
 
 ### local  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
-타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.NumberBaseType)  
+타입 - [NumberBaseType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.NumberBaseType)  
 
 설명 없음
 

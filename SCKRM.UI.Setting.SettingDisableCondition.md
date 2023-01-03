@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.UI.Setting  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SettingDisableCondition](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Setting.SettingDisableCondition)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SettingDisableCondition](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Setting.SettingDisableCondition)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## 설명
@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### setting  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [Setting](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Setting.Setting)  
+타입 - [Setting](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Setting.Setting)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 

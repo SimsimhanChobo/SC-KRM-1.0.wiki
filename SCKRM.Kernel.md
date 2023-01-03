@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [Kernel](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Kernel)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<Kernel\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Manager`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [Kernel](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Kernel)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<Kernel\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)  
 
 ## 설명
 총 관리자
@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### sckrmVersion  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [Version](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Version)  
+타입 - [Version](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Version)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 현재 SC KRM 버전
@@ -167,6 +167,15 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 [Application.platform](https://docs.unity3d.com/ScriptReference/Application-platform.html)
 
 
+### internetReachability  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+타입 - [NetworkReachability](https://docs.unity3d.com/ScriptReference/NetworkReachability.html)  
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+
+[Application.internetReachability](https://docs.unity3d.com/ScriptReference/Application-internetReachability.html)
+
+
 ### gameSpeed  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
@@ -226,6 +235,13 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 타입 - [Single](https://docs.microsoft.com/ko-kr/dotnet/api/System.Single?view=netframework-4.8)  
 
 1 / 60
+
+
+### streamingAssetsFolderName  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [const](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/const)  
+타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
+
+설명 없음
 
 
 

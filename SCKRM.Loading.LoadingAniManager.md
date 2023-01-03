@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Loading  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [LoadingAniManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Loading.LoadingAniManager)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [LoadingAniManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Loading.LoadingAniManager)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
@@ -33,7 +33,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ## 메소드
 ### LoadingStart  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [LoadingAni](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Loading.LoadingAni)  
+반환 타입 - [LoadingAni](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Loading.LoadingAni)  
 
 설명 없음
 

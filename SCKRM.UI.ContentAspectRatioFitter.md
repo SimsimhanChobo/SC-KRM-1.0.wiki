@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.UI  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ContentAspectRatioFitter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.ContentAspectRatioFitter)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ContentAspectRatioFitter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.ContentAspectRatioFitter)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [AspectRatioFitter](https://docs.unity3d.com/ScriptReference/UI.AspectRatioFitter.html)  
 
 ## 설명
@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### rectTransformTool  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformTool)  
+타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformTool)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 설명 없음

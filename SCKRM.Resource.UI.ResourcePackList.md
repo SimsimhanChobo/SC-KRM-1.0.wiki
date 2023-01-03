@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Resource.UI  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ResourcePackList](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.UI.ResourcePackList)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ResourcePackList](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.UI.ResourcePackList)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [MonoBehaviour](https://docs.unity3d.com/ScriptReference/MonoBehaviour.html)  
 
 ## 설명
@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### selectedResourcePacksContentLayout  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.VerticalLayout)  
+타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Layout.VerticalLayout)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### availableResourcePacksContentLayout  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.VerticalLayout)  
+타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Layout.VerticalLayout)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음

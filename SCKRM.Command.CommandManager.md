@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.Command  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CommandManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.CommandManager)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<CommandManager\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Manager`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CommandManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.CommandManager)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<CommandManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)  
 
 ## 설명
 싱글톤을 자동화하는 클래스 입니다  
@@ -30,7 +30,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### defaultCommandSource  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [DefaultCommandSource](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.DefaultCommandSource)  
+타입 - [DefaultCommandSource](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.DefaultCommandSource)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 

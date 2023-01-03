@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Rhythm  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [interface](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/interface)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IBeatValuePairAni\<TValue\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.IBeatValuePairAni`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [IBeatValuePairAni\<TValue\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Rhythm.IBeatValuePairAni`1)  
 
 ## 설명
 없음
@@ -19,7 +19,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### easingFunction  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [Ease](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Easing.Ease)  
+타입 - [Ease](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Easing.Ease)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 

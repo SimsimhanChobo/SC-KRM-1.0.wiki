@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.UI  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformTool)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformTool)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIBehaviour](https://docs.unity3d.com/ScriptReference/EventSystems.UIBehaviour.html)  
 
 ## 설명
@@ -27,7 +27,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### rectTransformTool  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformTool)  
+타입 - [RectTransformTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformTool)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 
 설명 없음
@@ -43,7 +43,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### localCorners  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectCorner](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectCorner)  
+타입 - [RectCorner](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectCorner)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -51,7 +51,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### worldCorners  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectCorner](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectCorner)  
+타입 - [RectCorner](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectCorner)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -64,7 +64,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ## 이벤트
 ### onBeforeTransformParentChanged  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformEvent)  
+타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformEvent)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
@@ -73,7 +73,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 
 ### onTransformParentChanged  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformEvent)  
+타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformEvent)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
@@ -82,7 +82,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 
 ### onRectTransformDimensionsChange  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformEvent)  
+타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformEvent)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
@@ -91,7 +91,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 
 ### onDidApplyAnimationProperties  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformEvent)  
+타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformEvent)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
@@ -100,7 +100,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 
 ### onCanvasHierarchyChanged  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformEvent)  
+타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformEvent)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
@@ -109,7 +109,7 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 
 ### onCanvasGroupChanged  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.RectTransformEvent)  
+타입 - [RectTransformEvent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.RectTransformEvent)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 

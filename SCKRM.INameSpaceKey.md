@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [interface](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/interface)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [INameSpaceKey](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.INameSpaceKey)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [INameSpaceKey](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.INameSpaceKey)  
 
 ## 설명
 없음

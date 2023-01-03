@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.Loading  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [LoadingAni](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Loading.LoadingAni)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ObjectPooling](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Object.ObjectPooling)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [LoadingAni](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Loading.LoadingAni)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ObjectPooling](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Object.ObjectPooling)  
 
 ## 설명
 오브젝트 풀링으로 생성된 오브젝트를 관리하는 클래스 입니다

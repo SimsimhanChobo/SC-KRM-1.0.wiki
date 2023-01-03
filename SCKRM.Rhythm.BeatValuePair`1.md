@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Rhythm  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [struct](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/builtin-types/struct)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [BeatValuePair\<TValue\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.BeatValuePair`1)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [BeatValuePair\<TValue\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Rhythm.BeatValuePair`1)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ValueType](https://docs.microsoft.com/ko-kr/dotnet/api/System.ValueType?view=netframework-4.8)  
 
 ## 설명
@@ -20,7 +20,7 @@ set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### value  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [TValue](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Rhythm.TValue)  
+타입 - [TValue](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Rhythm.TValue)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [virtual](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/virtual)  
 

@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Threads  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ThreadManager](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadManager)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ThreadManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadManager)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
@@ -100,119 +100,119 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 
 
 ### Create  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Threads.ThreadMetaData)  
+반환 타입 - [ThreadMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Threads.ThreadMetaData)  
 
 설명 없음
 

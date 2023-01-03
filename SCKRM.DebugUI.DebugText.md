@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.DebugUI  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [DebugText](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.DebugUI.DebugText)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UI](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.UI)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [DebugText](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.DebugUI.DebugText)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UI](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.UI)  
 
 ## 설명
 F3 디버그 모드의 텍스트를 관리하는 클래스 입니다
@@ -11,7 +11,7 @@ F3 디버그 모드의 텍스트를 관리하는 클래스 입니다
 ## 프로퍼티
 ### leftFastString  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [FastString](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Text.FastString)  
+타입 - [FastString](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Text.FastString)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 F3 디버그 모드의 왼쪽 텍스트를 표시하기 위한 FastString 인스턴스를 가져옵니다
@@ -19,7 +19,7 @@ F3 디버그 모드의 왼쪽 텍스트를 표시하기 위한 FastString 인스
 
 ### rightFastString  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [FastString](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Text.FastString)  
+타입 - [FastString](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Text.FastString)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
 F3 디버그 모드의 오른쪽 텍스트를 표시하기 위한 FastString 인스턴스를 가져옵니다
@@ -48,7 +48,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 ## 이벤트
 ### leftDebugText  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [DebugTextAction](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.DebugUI.DebugTextAction)  
+타입 - [DebugTextAction](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.DebugUI.DebugTextAction)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
@@ -57,7 +57,7 @@ F3 디버그 모드의 왼쪽 텍스트가 새로고침될때 호출되는 이�
 
 ### rightDebugText  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-타입 - [DebugTextAction](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.DebugUI.DebugTextAction)  
+타입 - [DebugTextAction](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.DebugUI.DebugTextAction)  
 add 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 

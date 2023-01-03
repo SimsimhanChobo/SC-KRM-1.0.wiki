@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.Command  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [TransformArgumentType](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.TransformArgumentType)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [BaseArgumentType\<TransformArgumentType, Transform\>](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Command.BaseArgumentType`2)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [TransformArgumentType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.TransformArgumentType)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [BaseArgumentType\<TransformArgumentType, Transform\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Command.BaseArgumentType`2)  
 
 ## 설명
 없음

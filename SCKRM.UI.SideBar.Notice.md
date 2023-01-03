@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.UI.SideBar  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [Notice](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.SideBar.Notice)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIObjectPooling](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.UIObjectPooling)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [Notice](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.SideBar.Notice)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIObjectPooling](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.UIObjectPooling)  
 
 ## 설명
 없음
@@ -11,7 +11,7 @@
 ## 프로퍼티
 ### verticalLayout  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.VerticalLayout)  
+타입 - [VerticalLayout](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Layout.VerticalLayout)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### childSizeFitter  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [ChildSizeFitter](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.Layout.ChildSizeFitter)  
+타입 - [ChildSizeFitter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.Layout.ChildSizeFitter)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -35,7 +35,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### icon  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
+타입 - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -43,7 +43,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### nameText  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
+타입 - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -51,7 +51,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### infoText  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
+타입 - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음

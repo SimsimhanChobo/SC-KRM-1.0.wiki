@@ -2,8 +2,8 @@
 네임스페이스 - SCKRM.UI.SideBar  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RunningTaskInfo](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.SideBar.RunningTaskInfo)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIObjectPooling](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.UIObjectPooling)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RunningTaskInfo](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.SideBar.RunningTaskInfo)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [UIObjectPooling](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.UIObjectPooling)  
 
 ## 설명
 없음
@@ -27,7 +27,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### progressBar  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [ProgressBar](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.UI.ProgressBar)  
+타입 - [ProgressBar](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.UI.ProgressBar)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음
@@ -43,7 +43,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### asyncTask  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.AsyncTask)  
+타입 - [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.AsyncTask)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 

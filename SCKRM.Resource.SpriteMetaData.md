@@ -2,7 +2,7 @@
 네임스페이스 - SCKRM.Resource  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SpriteMetaData](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Resource.SpriteMetaData)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SpriteMetaData](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SpriteMetaData)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
@@ -14,14 +14,14 @@
 ## 필드
 ### rect  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [JRect](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JRect)  
+타입 - [JRect](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Json.JRect)  
 
 설명 없음
 
 
 ### pivot  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [JVector2](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JVector2)  
+타입 - [JVector2](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Json.JVector2)  
 
 설명 없음
 
@@ -35,7 +35,7 @@
 
 ### border  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [JVector4](https://github.com/SimsimhanChobo/SC-KRM/wiki/SCKRM.Json.JVector4)  
+타입 - [JVector4](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Json.JVector4)  
 
 설명 없음
 
