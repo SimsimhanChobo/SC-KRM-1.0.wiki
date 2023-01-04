@@ -1,6 +1,6 @@
 # SaveLoadAttribute
 네임스페이스 - SCKRM.SaveLoad  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SaveLoadAttribute](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.SaveLoad.SaveLoadAttribute)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Attribute](https://docs.microsoft.com/ko-kr/dotnet/api/System.Attribute?view=netframework-4.8)  

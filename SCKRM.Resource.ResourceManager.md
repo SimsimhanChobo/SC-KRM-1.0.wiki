@@ -203,7 +203,7 @@ delete garbage
 
 ### AudioReset  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - UniTaskVoid  
+반환 타입 - UniTask  
 
 오디오를 리셋합니다
 
