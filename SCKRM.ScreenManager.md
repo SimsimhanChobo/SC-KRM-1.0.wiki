@@ -3,7 +3,7 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ScreenManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ScreenManager)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<ScreenManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ManagerBase\<ScreenManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ManagerBase`1)  
 
 ## 설명
 화면을 관리하는 클래스 입니다
@@ -42,7 +42,7 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-모든 모니터 해상도
+현재 모니터가 지원하는 모든 전체화면 해상도
 
 
 

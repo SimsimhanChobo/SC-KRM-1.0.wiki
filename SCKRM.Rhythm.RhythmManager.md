@@ -3,7 +3,7 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [RhythmManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Rhythm.RhythmManager)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Manager\<RhythmManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Manager`1)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ManagerBase\<RhythmManager\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ManagerBase`1)  
 
 ## 설명
 리듬을 관리하는 클래스 입니다
@@ -54,13 +54,13 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 리듬이 플레이 중 여부
 
 
-### yukiMode  
+### screenYukiMode  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-현재 유키 모드인지 여부
+현재 스크린 비트가 유키 모드인지 여부
 
 
 ### bpm  
@@ -153,13 +153,31 @@ set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/languag
 현재 스크린 비트
 
 
-### currentBeat1Beat  
+### currentBeatScreen1Beat  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 
-현재 1 비트
+현재 1 스크린 비트
+
+
+### bpmOffsetBeat  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+
+설명 없음
+
+
+### bpmOffsetTime  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+set 접근자 - [private](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/private) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+
+설명 없음
 
 
 
@@ -202,6 +220,13 @@ remove 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/langu
 ### SoundPlayerChange  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
+
+설명 없음
+
+
+### BeatToSecond  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 설명 없음
 

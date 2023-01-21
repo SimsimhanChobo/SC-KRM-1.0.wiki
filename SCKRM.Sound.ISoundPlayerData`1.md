@@ -3,7 +3,7 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [interface](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/interface)  
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ISoundPlayerData\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Sound.ISoundPlayerData`1)  
-[제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where MetaData : [SoundMetaDataParent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundMetaDataParent)   
+[제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where MetaData : [SoundMetaDataBase](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundMetaDataBase)   
 
 ## 설명
 없음

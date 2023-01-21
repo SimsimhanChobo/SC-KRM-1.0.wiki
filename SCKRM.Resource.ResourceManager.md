@@ -49,6 +49,14 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 설명 없음
 
 
+### allLoadedResources  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+타입 - [List\<Object\>](https://docs.microsoft.com/ko-kr/dotnet/api/System.Collections.Generic.List-1?view=netframework-4.8)  
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+
+설명 없음
+
+
 ### isInitialLoadPackTexturesEnd  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [Boolean](https://docs.microsoft.com/ko-kr/dotnet/api/System.Boolean?view=netframework-4.8)  
@@ -199,6 +207,13 @@ Resource refresh (Since the Unity API is used, we need to run it on the main thr
 
 찌꺼기를 삭제합니다  
 delete garbage
+
+
+### AllDestroy  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
+
+모든 리소스를 삭제합니다
 
 
 ### AudioReset  
@@ -436,7 +451,7 @@ Convert color to sprite (Since the Unity API is used, we need to run it on the m
 설명 없음
 
 
-### <SetAudio>g__soundMetaDataCreateFunc|86_0  
+### <SetAudio>g__soundMetaDataCreateFunc|89_0  
 엑세스 한정자 - [internal](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/internal) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - UniTask<SoundMetaData>  
 

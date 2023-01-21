@@ -3,7 +3,7 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CustomTextMeshProRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomTextMeshProRenderer)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [CustomAllTextRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllTextRenderer)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [CustomTextRendererBase](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomTextRendererBase)  
 
 ## 설명
 텍스트 메쉬 프로 렌더러

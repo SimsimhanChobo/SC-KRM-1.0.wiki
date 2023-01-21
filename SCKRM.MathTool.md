@@ -80,26 +80,33 @@
 
 ### Clamp  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
 설명 없음
 
 
 ### Clamp01  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
 설명 없음
 
 
 ### Distance  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
 설명 없음
 
 
-### Reapeat  
+### Repeat  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
+
+설명 없음
+
+
+### RepeatWhile  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
@@ -108,14 +115,14 @@
 
 ### Lerp  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
 설명 없음
 
 
 ### MoveTowards  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
 설명 없음
 
@@ -213,7 +220,7 @@
 
 ### ArithmeticSequenceSum  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Byte](https://docs.microsoft.com/ko-kr/dotnet/api/System.Byte?view=netframework-4.8)  
+반환 타입 - [SByte](https://docs.microsoft.com/ko-kr/dotnet/api/System.SByte?view=netframework-4.8)  
 
 설명 없음
 

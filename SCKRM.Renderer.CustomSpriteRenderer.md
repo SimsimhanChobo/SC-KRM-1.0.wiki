@@ -3,7 +3,7 @@
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [sealed](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/sealed)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
 [식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [CustomSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomSpriteRenderer)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [CustomSpriteRendererBase](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomSpriteRendererBase)  
 
 ## 설명
 스프라이트 렌더러

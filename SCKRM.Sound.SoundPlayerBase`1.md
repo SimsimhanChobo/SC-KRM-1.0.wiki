@@ -1,10 +1,10 @@
-# SoundPlayerParent
+# SoundPlayerBase
 네임스페이스 - SCKRM.Sound  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [abstract](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/abstract)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SoundPlayerParent\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Sound.SoundPlayerParent`1)  
-[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ObjectPooling](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Object.ObjectPooling)  
-[제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where MetaData : [SoundMetaDataParent](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundMetaDataParent)   
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [SoundPlayerBase\<MetaData\>](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Sound.SoundPlayerBase`1)  
+[상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [ObjectPoolingBase](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Object.ObjectPoolingBase)  
+[제네릭 제약 조건](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/types/generics) - where MetaData : [SoundMetaDataBase](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Resource.SoundMetaDataBase)   
 
 ## 설명
 내장 사운드 플레이어

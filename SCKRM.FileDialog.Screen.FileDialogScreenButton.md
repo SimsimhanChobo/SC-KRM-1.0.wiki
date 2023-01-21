@@ -19,7 +19,7 @@ get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language
 
 ### icon  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
-타입 - [CustomAllSpriteRenderer](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomAllSpriteRenderer)  
+타입 - [CustomSpriteRendererBase](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Renderer.CustomSpriteRendererBase)  
 get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public)  
 
 설명 없음

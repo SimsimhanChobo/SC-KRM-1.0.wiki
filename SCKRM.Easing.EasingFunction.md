@@ -466,16 +466,16 @@ Easing Function 관련 메소드가 들어있는 클래스 입니다
 설명 없음
 
 
-### GetEasingFunction  
+### EasingCalculate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Function](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Easing.Function)  
+반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 설명 없음
 
 
-### GetEasingFunctionDerivative  
+### EasingDerivativeCalculate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Function](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Easing.Function)  
+반환 타입 - [Double](https://docs.microsoft.com/ko-kr/dotnet/api/System.Double?view=netframework-4.8)  
 
 설명 없음
 
