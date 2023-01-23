@@ -1,15 +1,20 @@
-# ComponentTool
-네임스페이스 - SCKRM  
+# FleeManager
+네임스페이스 - SCKRM.Flee  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [ComponentTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ComponentTool)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [FleeManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Flee.FleeManager)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
 없음
 
 ## 프로퍼티
-없음  
+### expressionContext  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+타입 - ExpressionContext  
+get 접근자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+
+설명 없음
 
 ## 필드
 없음  
@@ -18,44 +23,30 @@
 없음  
 
 ## 메소드
-### GetComponentFieldSave  
+### Calculate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
+반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Flee.T)  
 
 설명 없음
 
 
-### GetComponentsFieldSave  
+### Calculate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [T[]](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
+반환 타입 - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 설명 없음
 
 
-### GetComponentInParentFieldSave  
+### Calculate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
+반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Flee.T)  
 
 설명 없음
 
 
-### GetComponentsInParentFieldSave  
+### Calculate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [T[]](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
-
-설명 없음
-
-
-### GetComponentInChildrenFieldSave  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [T](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
-
-설명 없음
-
-
-### GetComponentsInChildrenFieldSave  
-엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [T[]](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.T)  
+반환 타입 - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 설명 없음
 

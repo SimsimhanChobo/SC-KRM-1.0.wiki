@@ -1,8 +1,8 @@
-# DirectoryTool
+# TimeUtility
 네임스페이스 - SCKRM  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
 타입 - [class](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/class)  
-[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [DirectoryTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.DirectoryTool)  
+[식별자 이름](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/identifier-names) - [TimeUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.TimeUtility)  
 [상속](https://docs.microsoft.com/ko-kr/dotnet/csharp/fundamentals/object-oriented/inheritance) - [Object](https://docs.microsoft.com/ko-kr/dotnet/api/System.Object?view=netframework-4.8)  
 
 ## 설명
@@ -18,16 +18,23 @@
 없음  
 
 ## 메소드
-### Copy  
+### ToTime  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [Void](https://docs.microsoft.com/ko-kr/dotnet/api/System.Void?view=netframework-4.8)  
+반환 타입 - [String](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
 
 설명 없음
 
 
-### GetFiles  
+### ToLunarDate  
 엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
-반환 타입 - [String[]](https://docs.microsoft.com/ko-kr/dotnet/api/System.String?view=netframework-4.8)  
+반환 타입 - [DateTime](https://docs.microsoft.com/ko-kr/dotnet/api/System.DateTime?view=netframework-4.8)  
+
+설명 없음
+
+
+### ToSolarDate  
+엑세스 한정자 - [public](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/public) [static](https://docs.microsoft.com/ko-kr/dotnet/csharp/language-reference/keywords/static)  
+반환 타입 - [DateTime](https://docs.microsoft.com/ko-kr/dotnet/api/System.DateTime?view=netframework-4.8)  
 
 설명 없음
 

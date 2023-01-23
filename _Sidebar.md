@@ -34,15 +34,15 @@
   * [ScreenManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ScreenManager)
   * [AsyncTaskManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.AsyncTaskManager)
   * [AsyncTask](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.AsyncTask)
-  * [MathTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.MathTool)
-  * [ListTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ListTool)
-  * [StringTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.StringTool)
-  * [PathTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.PathTool)
-  * [DirectoryTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.DirectoryTool)
-  * [TimeTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.TimeTool)
-  * [ComponentTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ComponentTool)
-  * [GuidTool](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.GuidTool)
   * [CanvasRenderingCameraAsMainCamera](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.CanvasRenderingCameraAsMainCamera)
+  * [ComponentUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ComponentUtility)
+  * [DirectoryUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.DirectoryUtility)
+  * [GuidUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.GuidUtility)
+  * [ListUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.ListUtility)
+  * [MathUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.MathUtility)
+  * [PathUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.PathUtility)
+  * [StringUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.StringUtility)
+  * [TimeUtility](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.TimeUtility)
   * [Version](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Version)
   * [VideoManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.VideoManager)
   * Window
@@ -235,6 +235,8 @@
     * [InputType](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Input.InputType)
     * UI
       * [ControlSetting](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Input.UI.ControlSetting)
+  * Flee
+    * [FleeManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.Flee.FleeManager)
   * FileDialog
     * [FileDialogManager](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.FileDialogManager)
     * [ExtensionFilter](https://github.com/SimsimhanChobo/SC-KRM-1.0/wiki/SCKRM.FileDialog.ExtensionFilter)
